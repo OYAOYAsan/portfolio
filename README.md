@@ -1,4 +1,5 @@
-# portfolio  https://oyaoyasan.github.io/portfolio/?utm_source=chatgpt.com
+# portfolio 
+# https://oyaoyasan.github.io/portfolio/?utm_source=chatgpt.com
 IZU Portfoli
 完全にAIのみでつくりました。pcすら使わずにスマホだけです。
 htmlだけで作ってるのが面白いですが(笑)
